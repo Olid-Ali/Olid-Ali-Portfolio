@@ -10,8 +10,7 @@ Welcome to my personal portfolio! This website highlights my professional journe
 ## Technologies Used:
 - **HTML**, **CSS**, **JavaScript**: Frontend development technologies.
 
-## Link:
-Visit at: [olidali.github.io](https://olid-ali.github.io/OlidAli-Portfolio/)
+
 
 ## License:
 This project is licensed under the [MIT License](LICENSE).
